@@ -8,14 +8,6 @@ I build production web apps in TypeScript. On the research side, I measure how m
 - 🛠️ **Engineering:** Angular, React/Next.js and Node.js/NestJS apps, plus offline-first desktop and mobile builds with Electron and Ionic
 - 📍 Islamabad, Pakistan
 
-#### Featured work
-
-| Project | What it is | Built with |
-|---|---|---|
-| **Lightweight ciphers vs. Grover** | Grover oracles and simulations for PRESENT-80 and five ultralightweight authentication protocols (research code, available on request) | Python · Qiskit · Jupyter |
-| [**Mangla Garrison Padel Tennis**](https://mangla-padel-arena.vercel.app) | Live booking site for a padel venue: front end and API (client project) | React · TypeScript · Node.js · MongoDB |
-| [**next-architecture**](https://github.com/Maham9521/next-architecture) | Next.js 15 + React 19 starter with atomic UI folders, Redux Toolkit, TanStack Query and commit hooks | Next.js · TypeScript |
-
 #### Stack
 
 **Web** &nbsp;
